@@ -4,6 +4,13 @@ After you account for where a shot is taken, does chance quality (expected goals
 
 This project fits a small expected-goals model on public [StatsBomb open data](https://github.com/statsbomb/open-data) and compares it with raw shot counts. The 2015/16 Premier League and Serie A train the model. The 2022 World Cup and Euro 2024 are held out. The dashboard states the measured result. It does not ship the event data.
 
+## Live Demo
+
+**[Open Chance Quality Dashboard](https://chance-quality-phi.vercel.app/)**
+
+Explore the interactive dashboard comparing expected goals
+and shot volume as predictors of football match outcomes.
+
 ## Measured result
 
 On 115 held-out matches (FIFA World Cup 2022 and UEFA Euro 2024), xG difference and shot difference were not clearly separated: multinomial log loss **1.051** for xG difference and **1.044** for shot difference (gap **−0.007**, standard error **0.033**). The two tournaments do not agree. Shot difference was lower at the World Cup (gap −0.026 on 64 matches) and xG difference was lower at Euro 2024 (gap +0.018 on 51 matches). Both beat a constant prediction of the training result rates (log loss 1.083).
