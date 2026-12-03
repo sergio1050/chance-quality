@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --background: #101c16;
+  --foreground: #f4f0e6;
+  --card: #17281e;
+  --card-foreground: #f4f0e6;
+  --popover: #1c3024;
+  --popover-foreground: #f4f0e6;
+  --primary: #f0a202;
+  --primary-foreground: #1a1203;
+  --secondary: #24382c;
+  --secondary-foreground: #f4f0e6;
+  --muted: #24382c;
+  --muted-foreground: #c5d0c4;
+  --accent: #2c4638;
+  --accent-foreground: #f4f0e6;
+  --destructive: #e15b4a;
+  --destructive-foreground: #fff8f6;
+  --border: #2f4a3a;
+  --input: #3a5646;
+  --ring: #f0a202;
+  --chart-1: #f0a202;
+  --chart-2: #f4f0e6;
+  --chart-3: #7d9a86;
+  --chart-4: #d7c4a3;
+  --chart-5: #ef6f4a;
+  --radius: 0.7rem;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+}
+
+body {
+  background:
+    radial-gradient(1000px 420px at 8% -10%, #1c4030 0%, transparent 55%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #f0a202;
+  color: #1a1203;
+}

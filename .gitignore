@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+
+# StatsBomb open data is downloaded locally and is not redistributed.
+data/raw/
+data/interim/
+*.duckdb
+
+tmp-scaffold/
+
+web/node_modules/
+web/.next/
+web/out/
+web/tsconfig.tsbuildinfo
+
+.DS_Store

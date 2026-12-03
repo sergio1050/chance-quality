@@ -1,0 +1,44 @@
+{
+  "name": "chance-quality",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 4317 --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "next start --port 4317 --hostname 0.0.0.0",
+    "lint": "eslint"
+  },
+  "overrides": {
+    "@babel/code-frame": "7.29.7",
+    "@babel/core": "7.29.7",
+    "@babel/generator": "7.29.7",
+    "@babel/parser": "7.29.7",
+    "@babel/template": "7.29.7",
+    "@babel/traverse": "7.29.7",
+    "@babel/types": "7.29.7"
+  },
+  "dependencies": {
+    "@radix-ui/react-select": "^2.4.1",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-tabs": "^1.2.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.86.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^2.15.4",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
